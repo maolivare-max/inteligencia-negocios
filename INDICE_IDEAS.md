@@ -2,6 +2,8 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-11-30 · Tendencias inmobiliarias · Loteos con cuotas directas: la referencia de una loteadora que publica desistimientos, mora y gasto de venta (Score 11/20)
+- 2026-11-30 · Tendencias inmobiliarias · Loteos: las solicitudes de subdivisión ante el SAG caen a menos de la mitad del máximo (Score 12/20)
 - 2026-11-29 · Tendencias inmobiliarias · Loteos: medir ventas netas sobre consultas, trimestre a trimestre (Score 12/20)
 - 2026-11-29 · Tendencias inmobiliarias · Apuntar la captación del litoral central a las comunas de Santiago desde donde llega la gente (Score 13/20)
 - 2026-11-28 · Tendencias inmobiliarias · Persona mayor con vivienda pagada que se muda a la Región de Valparaíso (Score 12/20)
