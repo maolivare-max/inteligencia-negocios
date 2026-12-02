@@ -2,6 +2,7 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-02 · Tendencias inmobiliarias · Venta en verde con pago diferido a la entrega: vende hoy, se cae después (Score 13/20)
 - 2026-12-01 · Tendencias inmobiliarias · Rebaja temporal de IVA a vivienda nueva: cuánto llega al precio y qué pasa cuando vence (Score 13/20)
 - 2026-11-30 · Tendencias inmobiliarias · Loteos con cuotas directas: la referencia de una loteadora que publica desistimientos, mora y gasto de venta (Score 11/20)
 - 2026-11-30 · Tendencias inmobiliarias · Loteos: las solicitudes de subdivisión ante el SAG caen a menos de la mitad del máximo (Score 12/20)
