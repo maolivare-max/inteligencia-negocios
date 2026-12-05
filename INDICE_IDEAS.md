@@ -2,6 +2,8 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-05 · Tendencias inmobiliarias · El comprador que ya tiene otra propiedad: 38,7% de las compraventas del país (Score 11/20)
+- 2026-12-05 · Tendencias inmobiliarias · Hovnanian publica su embudo por etapa: la web se mantiene, cae todo lo que viene después (Score 12/20)
 - 2026-12-03 · Tendencias inmobiliarias · Fotos de la vivienda amoblada en vez de vacía (Score 11/20)
 - 2026-12-03 · Tendencias inmobiliarias · Lennar mide su respuesta a consultas en segundos: suben las citas, no las ventas (Score 13/20)
 - 2026-12-02 · Tendencias inmobiliarias · Venta en verde con pago diferido a la entrega: vende hoy, se cae después (Score 13/20)
