@@ -2,6 +2,7 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-17 · Tendencias inmobiliarias · Agente de IA que agenda visitas a la sala de ventas: el embudo publicado de Aedas Homes (España, obra nueva) (Score 10/20)
 - 2026-12-14 · Tendencias inmobiliarias · Activar la etiqueta de financiamiento del portal en vez de solo escribirlo en el aviso (Zonaprop, Argentina) (Score 13/20)
 - 2026-12-08 · Tendencias inmobiliarias · Ontario sin impuesto a la vivienda nueva por un año: siete meses de ventas medidas (Score 13/20)
 - 2026-12-05 · Tendencias inmobiliarias · El comprador que ya tiene otra propiedad: 38,7% de las compraventas del país (Score 11/20)
