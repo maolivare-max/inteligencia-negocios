@@ -2,6 +2,7 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-21 · Tendencias inmobiliarias · Loteo en cuotas propias: subir el pie bajó la mora y los contratos caídos (Los Portales y Centenario, Perú) (Score 11/20)
 - 2026-12-19 · Tendencias inmobiliarias · Airbnb pasó la comisión al propietario: la planilla "se paga con Airbnb" quedó desactualizada (Score 13/20)
 - 2026-12-17 · Tendencias inmobiliarias · Agente de IA que agenda visitas a la sala de ventas: el embudo publicado de Aedas Homes (España, obra nueva) (Score 10/20)
 - 2026-12-14 · Tendencias inmobiliarias · Activar la etiqueta de financiamiento del portal en vez de solo escribirlo en el aviso (Zonaprop, Argentina) (Score 13/20)
