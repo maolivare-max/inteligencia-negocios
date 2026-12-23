@@ -2,6 +2,9 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-23 · Tendencias inmobiliarias · Arriendo corto como argumento de venta: 4 de cada 10 anuncios nuevos en costa de EE.UU. ya no están al año (Score 11/20)
+- 2026-12-23 · Tendencias inmobiliarias · Lanzamiento en portal: la mitad de las vistas de un aviso llega en la primera semana (Score 11/20)
+- 2026-12-23 · Tendencias inmobiliarias · Loteos en cuotas directas en Chile: siete loteadores publican pie, plazo y tasa, y no todos calzan con el tope legal (Score 12/20)
 - 2026-12-22 · Tendencias inmobiliarias · Ciudad Maderas (México): una clasificadora estima 25% de contratos en mora y recuperación de 88,9% en lotes vendidos en cuotas (Score 10/20)
 - 2026-12-22 · Tendencias inmobiliarias · Loteo en cuotas directas: el interés tiene tope legal en Chile y ya tiene cifra (6,78% anual en UF) (Score 12/20)
 - 2026-12-21 · Tendencias inmobiliarias · Loteo en cuotas propias: subir el pie bajó la mora y los contratos caídos (Los Portales y Centenario, Perú) (Score 11/20)
