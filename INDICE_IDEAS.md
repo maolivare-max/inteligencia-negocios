@@ -2,6 +2,7 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-24 · Tendencias inmobiliarias · Búsqueda con IA como canal de leads: primer denominador publicado, y la ficha de Google sigue rindiendo seis veces más (Score 12/20)
 - 2026-12-23 · Tendencias inmobiliarias · Arriendo corto como argumento de venta: 4 de cada 10 anuncios nuevos en costa de EE.UU. ya no están al año (Score 11/20)
 - 2026-12-23 · Tendencias inmobiliarias · Lanzamiento en portal: la mitad de las vistas de un aviso llega en la primera semana (Score 11/20)
 - 2026-12-23 · Tendencias inmobiliarias · Loteos en cuotas directas en Chile: siete loteadores publican pie, plazo y tasa, y no todos calzan con el tope legal (Score 12/20)
