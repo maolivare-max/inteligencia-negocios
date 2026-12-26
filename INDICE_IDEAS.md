@@ -2,6 +2,8 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-26 · Tendencias inmobiliarias · Las dos semanas después de Navidad: Rightmove mide 57% más consultas y un récord de rebajas el 26-dic (Score 10/20)
+- 2026-12-26 · Tendencias inmobiliarias · Inversionista con tres o más DFL2: el SII ya contó el nicho y son hasta 101.156 personas (Score 11/20)
 - 2026-12-24 · Tendencias inmobiliarias · Búsqueda con IA como canal de leads: primer denominador publicado, y la ficha de Google sigue rindiendo seis veces más (Score 12/20)
 - 2026-12-23 · Tendencias inmobiliarias · Arriendo corto como argumento de venta: 4 de cada 10 anuncios nuevos en costa de EE.UU. ya no están al año (Score 11/20)
 - 2026-12-23 · Tendencias inmobiliarias · Lanzamiento en portal: la mitad de las vistas de un aviso llega en la primera semana (Score 11/20)
