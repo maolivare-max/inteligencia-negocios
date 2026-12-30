@@ -2,6 +2,8 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2026-12-30 · Tendencias inmobiliarias · "Se paga sola": cuánto debe rentar una vivienda para cubrir el dividendo, y la costa es donde menos alcanza (Score 11/20)
+- 2026-12-30 · Tendencias inmobiliarias · Ley 21.863: la regularización simplificada de viviendas se amplía a 180 m², 3.000 UF de avalúo y hasta 2029 (Score 13/20)
 - 2026-12-29 · Tendencias inmobiliarias · La CMF propone abaratar para los bancos el crédito con pie de 10% a 20% (Score 10/20)
 - 2026-12-29 · Tendencias inmobiliarias · Reavalúo de contribuciones: rige el 1-ene-2027 y el comprador no sabrá el monto hasta abril (Score 11/20)
 - 2026-12-28 · Tendencias inmobiliarias · Loteo en cuotas propias: urbanizar hasta 30% antes de lanzar (Brasil Terrenos) (Score 9/20)
