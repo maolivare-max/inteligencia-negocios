@@ -2,6 +2,7 @@
 
 _Generado automáticamente por `build_dashboard.py` — no editar a mano. Se regenera solo en cada push a `main` vía `.github/workflows/rebuild-dashboard.yml`._
 
+- 2027-01-02 · Tendencias inmobiliarias · Inversionista chico con una o dos propiedades extra: el nicho ya tiene tamaño oficial en Chile (Score 10/20)
 - 2027-01-01 · Tendencias inmobiliarias · Portal propio de la constructora para vender stock terminado al inversionista chico (Lennar, Dream Finders, Locate Alpha) (Score 11/20)
 - 2026-12-30 · Tendencias inmobiliarias · "Se paga sola": cuánto debe rentar una vivienda para cubrir el dividendo, y la costa es donde menos alcanza (Score 11/20)
 - 2026-12-30 · Tendencias inmobiliarias · Ley 21.863: la regularización simplificada de viviendas se amplía a 180 m², 3.000 UF de avalúo y hasta 2029 (Score 13/20)
